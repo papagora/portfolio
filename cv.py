@@ -2,8 +2,7 @@ import streamlit as st
 st.title("       PAPA GORA DIAGNE    ***")
 
 #sidebar:
-with st.sidebar:
-     st.image("hakimi.jpeg",width=150)
+with st.sidebar:     
      st.write("Technicien Superieur en Geomatique")
 
      st.markdown("---")
