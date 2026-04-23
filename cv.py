@@ -4,7 +4,7 @@ st.title("       PAPA GORA DIAGNE    ***")
 #sidebar:
 with st.sidebar:     
      st.write("Technicien Superieur en Geomatique")
-     st.image("hakimi.jpeg",width=150")
+     st.image("hakimi.jpeg",width=150)
      st.markdown("---")
      st.warning("COORDONEES:")
      st.write("* 📍 Rue dakar - grand yoff")
